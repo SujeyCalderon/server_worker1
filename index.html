@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#4CAF50" />
+  <title>𝕄𝕀𝕊 𝔼𝕊𝕋𝔸𝔻𝕆𝕊 𝔻𝔼 Áℕ𝕀𝕄𝕆</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header class="header">
+    <h1>·.★·.·´¯`·.·★ 𝓜𝓘𝓢 𝓔𝓢𝓣𝓐𝓓𝓞𝓢 𝓓𝓔 Á𝓝𝓘𝓜𝓞 ★·.·´¯`·.·★.·</h1>
+    <button class="menu-btn" aria-label="Abrir menú">&#9776;</button>
+    <nav class="menu" id="mainMenu" aria-label="Menú principal">
+      <ul>
+        <li><a href="#inicio"><span>𝐼𝓃𝒾𝒸𝒾𝑜</span><img src="images/Inicio.png" alt="Inicio"></a></li>
+        <li><a href="#reflexiones"><span>𝑅𝑒𝒻𝓁𝑒𝓍𝒾𝑜𝓃𝑒𝓈</span><img src="images/vista.png" alt="Reflexiones"></a></li>
+        <li><a href="#acerca"><span>𝒜𝒸𝑒𝓇𝒸𝒶 𝒹𝑒 𝓂í</span><img src="images/mi.png" alt="Mi"></a></li>
+        <li><a href="#advice"><span>𝒞𝑜𝓃𝓈𝑒𝒿𝑜𝓈</span><img src="images/consejo.png" alt="Consejos"></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="main-content">
+    <form id="estadoForm" aria-label="Formulario estado de ánimo">
+      <label for="estado">Estado de ánimo:</label>
+      <select id="estado" required>
+        <option value="">Selecciona un estado</option>
+        <option value="Feliz">Feliz</option>
+        <option value="Enojado">Enojado</option>
+        <option value="Triste">Triste</option>
+        <option value="Miedo">Miedo</option>
+        <option value="Estresado">Estresado</option>
+        <option value="Ansioso">Ansioso</option>
+      </select>
+
+      <label for="fecha">Fecha:</label>
+      <input type="date" id="fecha" required />
+
+      <label for="texto">¿Por qué te sientes así?</label>
+      <textarea id="texto" placeholder="Escribe aquí..." required></textarea>
+
+      <button type="submit" id="guardarBtn">Guardar</button>
+    </form>
+
+    <aside class="advice-card" id="advice" aria-labelledby="advice-title">
+      <h2 id="advice-title">𝕮𝖔𝖓𝖘𝖊𝖏𝖔𝖘 𝖕𝖆𝖗𝖆 𝖒𝖊𝖏𝖔𝖗𝖆𝖗 𝖙𝖚 𝖇𝖎𝖊𝖓𝖊𝖘𝖙𝖆𝖗 𝖊𝖒𝖔𝖈𝖎𝖔𝖓𝖆𝖑</h2>
+      <ul>
+        <li><strong>Respira y relájate:</strong> Dedica unos minutos al día a respirar profundo y tranquilizar tu mente.</li>
+        <li><strong>Conócete a ti mismo:</strong> Escribe cómo te sientes y ponle nombre a tus emociones.</li>
+        <li><strong>Muévete y cuida tu cuerpo:</strong> Haz ejercicio regularmente y duerme lo suficiente.</li>
+        <li><strong>Conecta con los demás:</strong> Habla de tus sentimientos con alguien de confianza y escucha activamente.</li>
+        <li><strong>Establece límites:</strong> Aprende a decir “no” cuando algo te afecte negativamente.</li>
+        <li><strong>Tiempo para ti:</strong> Dedica aunque sea unos minutos diarios a hacer algo que te haga feliz.</li>
+      </ul>
+      <p class="advice-foot">Pequeños pasos, grandes cambios ✨</p>
+    </aside>
+  </div>
+
+  <div id="cardsContainer" aria-live="polite"></div>
+
+  <script type="module" src="app/main.js"></script>
+</body>
+</html>

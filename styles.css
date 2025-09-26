@@ -1,0 +1,253 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: url('images/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #4A90E2, #7B5FC0);
+  padding: 25px 40px;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+}
+
+.header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.menu-btn {
+  font-size: 32px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+
+.menu ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.menu li a {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  text-decoration: none;
+  color: white;
+}
+
+.menu li a span {
+  margin-bottom: 4px;     
+  font-weight: bold;
+}
+
+.menu li a img {
+  width: 20px;              
+  height: 20px;
+  display: block;
+}
+
+.menu li a:hover span,
+.menu li a:hover img {
+  transform: scale(1.1);
+  transition: transform 0.2s;
+}
+
+.menu a:hover span {
+  text-decoration: underline;
+}
+
+.menu {
+  display: flex;
+}
+
+@media (max-width: 700px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 90px;
+    right: 20px;
+    background: rgba(123, 95, 192, 0.95);
+    padding: 15px;
+    border-radius: 8px;
+  }
+
+  .menu.show {
+    display: flex;
+  }
+
+  .menu li {
+    margin: 12px 0;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+
+
+.main-content {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;  
+  justify-content: center;
+  flex-wrap: wrap;        
+  max-width: 1100px;
+  margin: 50px auto 30px;
+  padding: 0 10px;
+}
+
+form#estadoForm,
+.advice-card {
+  flex: 1 1 500px;       
+  max-width: 500px;
+  min-width: 300px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  border: 1px solid rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 1024px) {
+  .main-content {
+    flex-wrap: nowrap;
+  }
+}
+
+label, select, input, textarea, button {
+  display: block;
+  width: 100%;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+button {
+  background: #7b5fc0;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #653c99;
+  transform: scale(1.02);
+}
+
+/* Card de consejos */
+.advice-card h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #4b0082;
+}
+
+.advice-card p,
+.advice-card ul {
+  margin: 0 0 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.advice-card ul {
+  padding-left: 20px;
+}
+
+.advice-card .advice-foot {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #666;
+  text-align: right;
+}
+
+/* Contenedor de cards guardadas */
+#cardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  background: #ffc0cb;
+  border-radius: 10px;
+  padding: 15px;
+  width: 220px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin: 5px 0;
+  color: #4b0082;
+}
+
+.card p {
+  margin: 3px 0;
+  font-size: 13px;
+  color: #444;
+}
+
+
+.card .delete-btn {
+  position: absolute;
+  bottom: 0;   
+  left: 0;     
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.card .delete-btn img {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+  .main-content {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  form#estadoForm,
+  .advice-card {
+    width: 100%;
+    max-width: none;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Mis Estados de Ánimo",
+  "short_name": "Estados",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4CAF50",
+  "description": "App simple para guardar estados de ánimo, con funcionalidades PWA y service worker.",
+  "icons": [
+    {
+      "src": "images/feliz.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/feliz.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
